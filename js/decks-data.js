@@ -1602,5 +1602,289 @@ const DECKS = [
         effect: "(This card cannot be in your main deck)\n[G GUARDIAN]-Opponent Turn's Guard Step-[COST][Discard a card with \"Heal\" in its card name from your hand], call this card to your (GC) from face down.\n[CONT][Rest] Wave-2nd or 3rd time: This unit gets [Shield]+5000.\n[ACT][G zone]: [COST][Counter Blast 1 & turn this card face down], choose a card on your circle or in your damage zone, and turn it face up."
       }
     ]
+  },
+  {
+    id: "nightrose-premium-deck",
+    name: "Nightrose Premium",
+    clan: "Stoicheia",
+    image: "assets/cards/vampire-princess-of-night-fog-nightrose-bt09.webp",
+    cards: [
+      {
+        name: "Vampire Princess of Night Fog, Nightrose",
+        image: "assets/cards/vampire-princess-of-night-fog-nightrose-bt09.webp",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "[AUTO](VC): When your rear-guard attacks or boosts, that unit gets [Power]+5000 until end of that battle, and retire that unit at the end of that battle.\n[AUTO](VC): When it attacks, [COST][Counter Blast 1], choose a column, call up to two cards from your drop zone to (RC) in that column, and if your opponent's vanguard is grade 3 or greater, this unit gets [Power]+10000 until end of that battle."
+      },
+      {
+        name: "Ghostie Leader, Beatrice",
+        image: "assets/cards/ghostie-leader-beatrice.webp",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "[AUTO](VC/RC): When placed, [COST][Soul Blast 1], and call a card not named \"Ghostie Leader, Beatrice\" from your drop zone to (RC).\n[CONT](VC): All of your units with \"Ghostie\" in their card names on your (VC) or (RC) get \"Intercept\" and [Power]+5000/[Shield]+5000.\n[AUTO](VC): When your rear-guard is retired by a card's ability during your turn, [COST][Counter Blast 1], and call a card with \"Ghostie\" in its card name and grade less than the grade of the retired unit from your drop zone to (RC)."
+      },
+      {
+        name: "Mighty Rogue, Nightstorm",
+        image: "assets/cards/mighty-rogue-nightstorm-ss09.webp",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "[AUTO]: Hollow (When this unit is placed on (RC), you may have it become hollowed. If you do, retire it at the end of turn)\n[AUTO](RC) 1/Turn: [COST][Counter Blast 1 & Soul Blast 1], at the end of the battle that this unit attacked a vanguard, if this unit is hollowed, you may pay the cost. If you do, choose up to one card not named \"Mighty Rogue, Nightstorm\" from your drop zone, and call it to (RC), and this unit is not on (RC).\n[AUTO](VC/RC): [COST][Soul Blast 1 & Counter Blast 1], when this unit is placed on (RC), you may pay the cost. If you do, look at the top five cards of your deck, search for up to one card with the hollow ability from among them, reveal it to your opponent, put it into hand, and shuffle the deck."
+      },
+      {
+        name: "Dragon Undead, Skull Dragon",
+        image: "assets/cards/dragon-undead-skull-dragon.webp",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "[CONT](Hand): This card cannot be normal called.\n[CONT](VC/RC): During your turn, this unit gets [Power]+2000 for each card in your drop zone.\n[AUTO](VC/RC): At the end of the battle that it attacked, retire this unit."
+      },
+      {
+        name: "Forbidoll Surrogate",
+        image: "assets/cards/forbidoll-surrogate.webp",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "(Regalis Piece) (You may only have one Regalis Piece in your deck, and use it a total of once in a fight)\nSearch your deck or drop for up to a total of two grade 3 or 4 unit cards with different card names and reveal them, call all revealed grade 3 cards to (RC), and put all revealed grade 4 cards into hand. If you searched the deck, shuffle the deck. (You may also search for only one card)"
+      },
+      {
+        name: "Skeleton Cannoneer",
+        image: "assets/cards/skeleton-cannoneer.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[AUTO]: Hollow (When this unit is placed on (RC), you may have it become hollowed. If you do, retire it at the end of turn)\n[AUTO](GB1): [COST][Soul Blast 1], when this unit is placed on (RC) from your drop zone, you may pay the cost. If you do, choose up to one of your opponent's rear-guards, and retire it. Then, if this unit is hollowed, draw a card."
+      },
+      {
+        name: "King Serpent",
+        image: "assets/cards/king-serpent.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[AUTO]: When this unit is placed on (RC) from your drop zone, [COST][Soul Blast 1], choose a card in your damage zone, and turn it face up."
+      },
+      {
+        name: "Greed Shade",
+        image: "assets/cards/greed-shade.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[CONT](VC/RC): During your turn, if your drop zone has ten or more cards, this unit gets [Power]+5000.\n[AUTO](RC): When placed, [COST][discard a card from your hand], put two cards from the top of your deck into your drop zone, and return a card not named \"Greed Shade\" from your drop zone to your hand."
+      },
+      {
+        name: "Pirate Swordsman, Colombard",
+        image: "assets/cards/pirate-swordsman-colombard-ss10.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[AUTO]: When this unit is placed on (VC) or (RC), [COST][Soul Blast 1], search your deck for up to one card, discard it, and shuffle your deck. Then, call up to one card from your drop zone to (RC). This ability may only be used by a card with the same card name once a turn."
+      },
+      {
+        name: "Stormride Ghost Ship",
+        image: "assets/cards/stormride-ghost-ship.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[CONT](Hand): This card cannot be normal called. (Cannot be called to (RC) either)\n[AUTO](RC): When this unit attacks, this unit gets [Power]+15000 until end of that battle. At the end of that battle, draw a card, and retire this unit."
+      },
+      {
+        name: "Witch Doctor of Languor, Negrolazy",
+        image: "assets/cards/witch-doctor-of-languor-negrolazy.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[AUTO]: Hollow (When placed on (RC), you may have it become hollowed. If you do, retire it at the end of turn)\n[AUTO](RC): When this unit becomes hollowed other than during battle phase, if you have a grade 3 or greater vanguard with \"Nightrose\" in its card name, [COST][Soul Blast 1], choose a card from your drop zone, and call it to (RC).\n[AUTO](RC)(GB1): When this hollowed unit is retired from (RC), if you have a grade 3 or greater vanguard with \"Nightrose\" in its card name, and you did not [Counter Blast] this turn, [COST][Counter Blast 1]."
+      },
+      {
+        name: "Ransack Shade",
+        image: "assets/cards/ransack-shade.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "(Not yet officially released in English at time of writing - translated from the Japanese DZ-BT15 printing)\n[CONT]: Hollow (When placed on (RC), you may have it become hollowed. If you do, retire it at the end of turn)\n[AUTO](RC): [COST][Counter Blast 1] (This cost can be paid as [Counter Blast 0] if this unit was placed by the ability of a heart card with \"Nightrose\" in its card name), when this unit is placed on (RC) during your ride phase or main phase, if your vanguard belongs to Granblue only, choose one of the following.\n・Draw a card.\n・If your vanguard is grade 3 or greater, choose a card from your drop zone, and call it to (RC).\n[AUTO]: When this unit becomes hollowed, if you have a \"Vampire Princess of Night Fog, Nightrose\" crest, this unit gets [Power]+5000 until end of that turn."
+      },
+      {
+        name: "Witch Doctor of Powdered Bone, Negrobone",
+        image: "assets/cards/witch-doctor-of-powdered-bone-negrobone-bt09.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[ACT](Drop zone): [COST][Discard a card from your hand & put this card on the bottom of your deck], and call a grade 1 from your drop zone to (RC). If your drop zone has ten or more cards, you may call any grade instead."
+      },
+      {
+        name: "Skeleton Sea Navigator",
+        image: "assets/cards/skeleton-sea-navigator.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[ACT](RC): [COST][Rest two rear-guards], and put five cards from the top of your deck into the drop zone."
+      },
+      {
+        name: "Damian the Ghostie",
+        image: "assets/cards/damian-the-ghostie.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[AUTO](VC/RC): When placed from hand, search your deck for up to one card with \"Ghostie\" in its card name, put it into your drop zone, and shuffle your deck.\n[AUTO](RC): At the end of the battle it attacked, if you have a vanguard with \"Ghostie\" in its card name, [COST][retire this unit], and if you did not [Charge] from the ability of \"Damian the Ghostie\" this turn, [Charge] 1."
+      },
+      {
+        name: "Witch Doctor of Powdered Bone, Negrobone",
+        image: "assets/cards/witch-doctor-of-powdered-bone-negrobone-gbt06.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[AUTO](GB1): [COST][Soul Blast 1], at the end of the battle that this unit boosted a rear-guard, if you have a vanguard with \"Nightrose\" in its card name, you may pay the cost. If you do, retire the unit that was boosted during that battle, choose up to one card with the hollow ability from your drop zone, and call it to (RC)."
+      },
+      {
+        name: "Parting Shade",
+        image: "assets/cards/parting-shade.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[AUTO]: When this unit is placed by riding from \"Undying Departed, Grenache\", draw a card, and you get a \"Vampire Princess of Night Fog, Nightrose\" crest."
+      },
+      {
+        name: "Tommy the Ghostie Brothers",
+        image: "assets/cards/tommy-the-ghostie-brothers.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[CONT](Hand): While paying the cost for Stride, this card may be discarded as a grade 3.\n[ACT](Hand): If you have a \"Vampire Princess of Night Fog, Nightrose\" crest, [COST][discard this card], search your deck or drop zone for up to one grade 3 card with \"Nightrose\" in its card name, reveal it and put it into hand, and if you searched the deck, shuffle the deck."
+      },
+      {
+        name: "Witch Doctor of Powdered Bone, Negrobone",
+        nameJp: "粉骨の呪術師 ネグロボーン",
+        image: "assets/cards/witch-doctor-of-powdered-bone-negrobone-dzss03.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[AUTO](RC): At the end of the battle that this unit, placed from your drop zone this turn, boosted, if you have a \"Vampire Princess of Night Fog, Nightrose\" crest, [COST][retire this unit], and draw a card."
+      },
+      {
+        name: "Rampage Shade",
+        image: "assets/cards/rampage-shade.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "[CONT]: Sentinel (You may only have up to four cards with \"[CONT]: Sentinel\" in a deck.)"
+      },
+      {
+        name: "Gust Djinn",
+        image: "assets/cards/gust-djinn.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "[CONT]: Sentinel (You may only have up to four cards with \"[CONT]: Sentinel\" in a deck.)\n[AUTO](GC): When placed, [COST][discard a card from your hand], and one of your units cannot be hit until end of that battle."
+      },
+      {
+        name: "Rick the Ghostie",
+        image: "assets/cards/rick-the-ghostie.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "(You may only have up to four cards with \"[Heal]\" in a deck.)"
+      },
+      {
+        name: "Rough Seas Banshee",
+        image: "assets/cards/rough-seas-banshee.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "(This is a trigger unit. Front row: 10000, Back row: 5000.)"
+      },
+      {
+        name: "Wild Seas Banshee",
+        image: "assets/cards/wild-seas-banshee.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "[AUTO](RC)(GB1): When your vanguard attacks, [COST][put this unit into your soul], draw a card, and one of your vanguards gets [Power]+10000 until end of that battle."
+      },
+      {
+        name: "Chad the Ghostie",
+        image: "assets/cards/chad-the-ghostie.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "[CONT](Hand): While paying the cost for Stride, this card may be discarded as a grade 3."
+      },
+      {
+        name: "Undying Departed, Grenache",
+        image: "assets/cards/undying-departed-grenache-bt09.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "[AUTO]: When rode upon, draw a card. Then, if your opponent's vanguard is grade 1 or greater, put a Quick Shield ticket into your hand."
+      },
+      {
+        name: "Ghostie Great Emperor, Big Obadiah",
+        image: "assets/cards/ghostie-great-emperor-big-obadiah.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them], [STRIDE] this card on your (VC) from face down.\n[ACT](VC) 1/Turn: [COST][Soul Blast 1 & turn a card from your G zone face up], search your deck for up to five cards, put them into your drop zone, shuffle your deck, call up to two cards from your drop zone to (RC) for each face up card in your G zone, and they get [Power]+5000 until end of turn."
+      },
+      {
+        name: "Wight Legion Sailing Ship, Bad Bounty",
+        image: "assets/cards/wight-legion-sailing-ship-bad-bounty.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them], [STRIDE] this card on your (VC) from face down.\n[AUTO](VC): At the end of the battle it attacked, [COST][Counter Blast 1 & discard three cards from your hand], put this unit into your G zone face up, and ride up to one grade 3 card from your drop zone as (VC)."
+      },
+      {
+        name: "Pirate King of Everlasting Darkness, Bartholomew",
+        image: "assets/cards/pirate-king-of-everlasting-darkness-bartholomew.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them], [STRIDE] this card on your (VC) from face down.\n[AUTO](VC): When this unit attacks, [COST][Soul Blast 1], choose up to three cards with different card names from your drop zone, call them to (RC), and those called units get [Power]+5000 until end of turn.\n[CONT](VC): If your drop zone has thirty or more cards, when your opponent would call cards from hand to (GC), they must call three or more at the same time."
+      },
+      {
+        name: "Mist Phantasm Pirate King, Nightrose",
+        nameJp: "霧幻の海賊王 ナイトローズ",
+        image: "assets/cards/mist-phantasm-pirate-king-nightrose.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Discard a grade 3 card with \"Nightrose\" in its card name from your hand], [STRIDE] this card on your (VC) from face down. (When you Stride, your original vanguard becomes a heart card, and this unit gets that card's power and card name. At the end of the turn, return this unit face up.)\n[AUTO](VC): [GB2] When this unit attacks a vanguard, [COST][Counter Blast 1 & retire two rear-guards], choose up to two grade 2 or greater cards with different card names from your drop zone, and call them to (RC). If your drop zone has ten or more cards, this unit gets [Critical]+1 until end of that battle, and if your drop zone has fifteen or more cards, all of those called units get [Power]+10000 until end of turn."
+      },
+      {
+        name: "Ghostie Great King, Obadiah",
+        nameJp: "亡霊大帝 オバディア",
+        image: "assets/cards/ghostie-great-king-obadiah.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Choose one or more cards from your hand with the sum of their grades being 3 or greater, and discard them], [STRIDE] this card on your (VC) from face down. (When you Stride, your original vanguard becomes a heart card, and this unit gets that card's power and card name. At the end of the turn, return this unit face up.)\n[ACT](VC) 1/Turn: [COST][turn a card from your G zone face down], look at the top five cards of your deck, choose up to one card from among them, discard it, and shuffle the deck. Choose up to one card from your drop zone, and call it to (RC). If you called a unit with the hollow ability, that unit gets [Power]+5000 until end of turn."
+      },
+      {
+        name: "Unfading Ship, Immortal Galleon",
+        image: "assets/cards/unfading-ship-immortal-galleon.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them], [STRIDE] this card on your (VC) from face down.\n[AUTO](GB8): When this unit is placed on (VC), choose up to five cards from your drop zone, call them to separate (RC), they get [Power]+10000 until end of turn, and at the end of that turn, retire the units called with this effect."
+      },
+      {
+        name: "Zeroth Dragon of Distant Sea, Megiddo",
+        image: "assets/cards/zeroth-dragon-of-distant-sea-megiddo.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[ULTIMATE STRIDE]-Stride Step-[COST][Choose a card with the same card name as your vanguard from your hand, and discard it], [STRIDE] this card on your (VC) from face down.\n[AUTO]: When placed on (VC), [COST][Counter Blast 2], choose up to five cards in total from your hand or drop zone, call them to separate (RC), and until end of turn, they get [Power]+5000, and \"[AUTO](RC): At the end of the battle that this unit attacked, choose one of your other rear-guards, and you may exchange positions with this unit.\""
+      },
+      {
+        name: "Pirate King of the Roseate Twilight, Nightrose",
+        image: "assets/cards/pirate-king-of-the-roseate-twilight-nightrose.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them], [STRIDE] this card on your (VC) from face down.\n[ACT](VC) 1/Turn: [COST][Soul Blast 1 & choose a face down card with the same card name as this unit from your G zone, and turn it face up], choose up to the number of cards in your drop zone as the number of face up cards in your G zone +1, call them to separate (RC) as hollowed, and if you called three or more cards, this unit gets [Critical]+1.\n[AUTO](VC): At the beginning of your battle phase, choose one of your units for each card with \"Nightrose\" in its card name in your drop zone, and they get [Power]+5000 until end of turn."
+      },
+      {
+        name: "Diabolist of Solicitation, Negronora",
+        image: "assets/cards/diabolist-of-solicitation-negronora.webp",
+        grade: "G (Guardian)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[G GUARDIAN] (Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[COST][Choose a card with \"Heal\" from your hand, and discard it], call this card to your (GC) from face down.\n[AUTO](GB1): [COST][Counter Blast 1 & choose a face down G guardian from your G zone, and turn it face up], when this unit is placed on (GC), you may pay the cost. If you do, choose two cards of different grades from your drop zone, and you may call them to (RC)."
+      },
+      {
+        name: "Great Witch Doctor of Banquets, Negrolily",
+        image: "assets/cards/great-witch-doctor-of-banquets-negrolily.webp",
+        grade: "G (Guardian)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[G GUARDIAN] (Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[COST][Choose a card with \"Heal\" from your hand, and discard it], call this card to your (GC) from face down.\n[AUTO]: [COST][Counter Blast 1 & choose one of your rear-guards, and retire it], when this unit is placed on (GC), you may pay the cost. If you do, choose up to one normal unit with \"Ghostie\" in its card name from your drop zone, call it to an open (RC), and this unit gets [Shield]+10000 until end of that battle."
+      },
+      {
+        name: "Diabolist of Tombs, Negromode",
+        image: "assets/cards/diabolist-of-tombs-negromode.webp",
+        grade: "G (Guardian)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[G GUARDIAN] (Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[COST][Choose a card with \"Heal\" from your hand, and discard it], call this card to your (GC) from face down.\n[AUTO][COST][Soul Blast 1]: When this unit is placed on (GC), if the number of cards in your drop zone is five or more, you may pay the cost. If you do, this unit gets [Shield]+5000 until end of that battle, then, if it is ten or more, this unit gets [Shield]+5000, then, if it is fifteen or more, this unit gets [Shield]+5000."
+      },
+      {
+        name: "Eclipse Dragonhulk, Deep Corpse Dragon",
+        image: "assets/cards/eclipse-dragonhulk-deep-corpse-dragon.webp",
+        grade: "G (Guardian)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[G GUARDIAN] (Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[COST][Choose a card with \"Heal\" from your hand, and discard it], call this card to your (GC) from face down.\n[AUTO][COST][Put two cards from the top of your deck into your drop zone]: When this unit is placed on (GC), you may pay the cost. If you do, this unit gets [Shield]+5000 until end of that battle."
+      },
+      {
+        name: "Vampire Princess of Night Fog, Nightrose (Crest)",
+        image: "assets/cards/vampire-princess-of-night-fog-nightrose-crest.webp",
+        grade: "Crest",
+        section: "Stride",
+        effect: "(This is a Crest — a support card tied to the G zone, not part of the 50-card main deck.)\n[CONT]: You can perform Stride, and cannot ride grade 3 or greater cards without \"Nightrose\" in their card names.\n[CONT]: The original [Power] of your grade 3 cards with \"Nightrose\" in their card names become 13000. (Including heart cards)\n[CONT]: During your turn, if you have a grade 3 or greater vanguard with \"Nightrose\" in its card name, all of your front row units get [Power]+5000 for each face up card in your G zone.\n[AUTO]: When three or more of your cards are discarded at the same time by your vanguard's ability, choose a card from among the discarded cards, and you may put it on the bottom of the deck."
+      }
+    ]
   }
 ];
