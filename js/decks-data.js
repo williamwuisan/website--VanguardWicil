@@ -1886,5 +1886,193 @@ const DECKS = [
         effect: "(This is a Crest — a support card tied to the G zone, not part of the 50-card main deck.)\n[CONT]: You can perform Stride, and cannot ride grade 3 or greater cards without \"Nightrose\" in their card names.\n[CONT]: The original [Power] of your grade 3 cards with \"Nightrose\" in their card names become 13000. (Including heart cards)\n[CONT]: During your turn, if you have a grade 3 or greater vanguard with \"Nightrose\" in its card name, all of your front row units get [Power]+5000 for each face up card in your G zone.\n[AUTO]: When three or more of your cards are discarded at the same time by your vanguard's ability, choose a card from among the discarded cards, and you may put it on the bottom of the deck."
       }
     ]
+  },
+  {
+    id: "harri-standard-deck",
+    name: "Harri Standard",
+    clan: "Dark States",
+    image: "assets/cards/masked-magician-harri-ss02.webp",
+    cards: [
+      {
+        name: "Masked Magician, Harri",
+        image: "assets/cards/masked-magician-harri-ss02.webp",
+        grade: "G3",
+        section: "Ride Line",
+        effect: "[AUTO](VC)[Counter Blast 2]: When this unit attacks a vanguard, choose up to one card from your soul, call it to (RC), and that unit and this unit get [Power]+3000 until end of turn.\nMagia-[AUTO](VC): When your G unit Strides during your turn, [COST][Soul Blast 1], choose up to one card from your soul, call it to (RC), and it gets [Power]+5000 until end of turn. At the end of that turn, put that called unit into the soul."
+      },
+      {
+        name: "Card Dealer, Jacqueline",
+        image: "assets/cards/card-dealer-jacqueline.webp",
+        grade: "G2",
+        section: "Ride Line",
+        effect: "[AUTO]: When this unit is rode upon by a grade 3 with \"Harri\" in its card name, [COST][Soul Blast 1], look at the top seven cards of your deck, choose up to two normal units without sentinel from among them, reveal them, choose one of the revealed cards, put it into hand, put the rest of the revealed cards into soul, and shuffle the deck.\n[AUTO]: When this unit is placed on (RC) from soul, this unit gets [Power]+5000 until end of turn."
+      },
+      {
+        name: "Moonlight Melody Tamer, Betty",
+        image: "assets/cards/moonlight-melody-tamer-betty.webp",
+        grade: "G1",
+        section: "Ride Line",
+        effect: "[AUTO]: When this unit is placed by riding from \"Happiness Collector\", draw a card, and you get a \"Masked Magician, Harri\" crest."
+      },
+      {
+        name: "Happiness Collector",
+        image: "assets/cards/happiness-collector-ss02.webp",
+        grade: "G0",
+        section: "Ride Line",
+        effect: "[AUTO]: When this unit is rode upon, if you went second, draw a card."
+      },
+      {
+        name: "Dragon Masquerade, Harri",
+        image: "assets/cards/dragon-masquerade-harri-ss02.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Discard a grade 3 card with \"Harri\" in its card name from your hand], [STRIDE] this card on your (VC) from face down. (When you Stride, your original vanguard becomes a heart card, and this unit gets that card's power and card name. At the end of the turn, return this unit face up.)\nMagia-[AUTO](VC)[Soul Blast 1 & 2]: When this unit attacks a vanguard, [COST][Soul Blast 1], choose up to two cards with different card names from your soul, put two rear-guards into soul, choose up to two of your opponent's rear-guards, and put them into soul. At the end of that turn, put that called unit into the soul."
+      },
+      {
+        name: "Jester Demonic Dragon, Lunatec Dragon",
+        image: "assets/cards/jester-demonic-dragon-lunatec-dragon.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them], [STRIDE] this card on your (VC) from face down. (When you Stride, your original vanguard becomes a heart card, and this unit gets that card's power and card name. At the end of the turn, return this unit face up.)\nMagia-[ACT](VC)[Turn a card from G zone face up] 1/Turn: [COST][Soul Blast 1], look at the top five cards of your deck, choose up to one card from among them, put it into soul, and shuffle the deck. Choose up to one card from your soul, and call it to (RC). At the end of that turn, put that called unit into the soul."
+      },
+      {
+        name: "Great Illusion Technique of the Other World, Fairfield",
+        nameJp: "異界の大奇術 フェアフィールド",
+        image: "assets/cards/great-illusion-technique-of-the-other-world-fairfield.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(Not yet officially released in English at time of writing - translated from the Japanese DZ-BT15 printing)\n(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them], [STRIDE] this card on your (VC) from face down. (When you Stride, your original vanguard becomes a heart card, and this unit gets that card's power and card name. At the end of the turn, return this unit face up.)\nMagia-[ACT](VC) 1/Turn: [COST][Choose up to two cards from your G zone with the same card name, and turn them face down], [Counter Blast] equal to your soul and each of those unit cards' combined cost, and call those cards to separate (RC). If your G zone has three or more face up cards, choose one of the units called with this effect, and it gets [Power]+10000. At the end of that turn, put the units called with this ability into your soul."
+      },
+      {
+        name: "Sparkling Megatrick of the Crescent Moon",
+        image: "assets/cards/sparkling-megatrick-of-the-crescent-moon.webp",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "This card can be played from drop, and play this if you have a \"Masked Magician, Harri\" crest. Bind this card, and perform one of the following.\n・Look at the top seven cards of your deck, choose up to one card from among them, put it into soul, shuffle the deck, and your vanguard gets [Power]+5000 until end of turn.\n・Choose a card from your soul, call it to (RC), and it gets [Power]+5000 until end of turn.\n[AUTO]: When this card is discarded from hand while paying the cost for Stride, choose one of your vanguards or hearts, and until end of turn, reduce the next [Soul Blast] cost you pay for that card's abilities by 1."
+      },
+      {
+        name: "Showered Applause Dragon",
+        nameJp: "シャワードアプローズ・ドラゴン",
+        image: "assets/cards/showered-applause-dragon.webp",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "[CONT]: If your vanguard's clan is only Pale Moon, this card is only Pale Moon.\n[CONT]: When this unit is placed on (RC), if your vanguard's clan is only Pale Moon, choose a card from your drop zone, and put it into soul.\n[AUTO][Soul Blast 1] 1/Turn: During your turn, if this unit was placed on (RC) from soul this turn, this unit gets [Power]+5000. If your opponent's vanguard is grade 3 or greater, it gets [Power]+10000 instead of +5000."
+      },
+      {
+        name: "Jazzy Juggler",
+        nameJp: "ジャジィー・ジャグラー",
+        image: "assets/cards/jazzy-juggler.webp",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "[AUTO]: When this card is discarded from hand during your ride phase, if you have a \"Masked Magician, Harri\" crest, you may put this card into soul.\n[CONT]: If you have a \"Masked Magician, Harri\" crest, this card gets all of the following.\n・[AUTO](Soul): When your vanguard is attacked, this turn, if a card with the same card name as this card has not been called to (RC), you may call this card to (RC).\n・[CONT](RC): This unit gets [Power]+10000."
+      },
+      {
+        name: "Upstream Dragon",
+        image: "assets/cards/upstream-dragon-ss03.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[AUTO](RC)(GB1) (Active if you have one or more face up G units in total on your (VC) or G zone): When this unit attacks a vanguard, this unit gets [Power]+5000 until end of that battle. At the end of that battle, [COST][put this unit on the bottom of the deck], search your deck for up to one grade 1 card, call it to a back row (RC), and shuffle your deck."
+      },
+      {
+        name: "Protection: Twincast",
+        image: "assets/cards/protection-twincast.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "(Regalis Piece) (You may only have one Regalis Piece in your deck, and use it a total of once in a fight)\nChoose one of your units being attacked, and it gets [Power]+10000 until end of that battle.\n[CONT]: This card's [AUTO] ability can be resolved even if you have resolved a Regalis Piece ability this fight.\n[AUTO][Drop]: When your unit is attacked, [COST][remove this card from drop], choose one of your units being attacked, and it gets [Power]+5000 until end of that battle for each grade of that unit."
+      },
+      {
+        name: "Spike Wildmaster, Farnchit",
+        image: "assets/cards/spike-wildmaster-farnchit.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[AUTO]: When this unit is placed on (RC), if you have a \"Masked Magician, Harri\" crest, [COST][Counter Blast 1] or put a card from hand into soul, and draw a card.\n[CONT](RC): If you have a grade 3 or greater vanguard with \"Harri\" in its card name, this unit gets \"Boost\".\nMagia-[AUTO](RC): At the end of the battle this unit attacked, if you have a grade 3 or greater vanguard with \"Harri\" in its card name, and you did not call a unit from your soul this battle phase, [COST][Counter Blast 3 & put this unit into soul], choose up to one card with a different card name from this card from your soul, and call it to (RC). At the end of that turn, put that called unit into the soul."
+      },
+      {
+        name: "Steam Performer, Tougue",
+        image: "assets/cards/steam-performer-tougue.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[AUTO]: When this card is put into the soul by your card's ability, if you have a vanguard with only Pale Moon for its clan, [COST][bind this card], search your deck or drop zone for up to one grade 3, and put it into the soul. If you searched the deck, shuffle the deck."
+      },
+      {
+        name: "Dream Sky Mutual Love, Naama & Samael",
+        image: "assets/cards/dream-sky-mutual-love-naama-samael.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[AUTO]: When this unit is placed on (RC) other than during the battle phase, perform one of the following.\n・[COST][Energy Charge 1], choose a card from your damage zone, put it into hand, and put the top card of your deck into the damage zone face down.\n・[COST][Energy Charge 1], look at the top five cards of your deck, choose up to one grade 3 card without Regalis Piece from among them, reveal it and put it into hand, and shuffle the deck.\n[AUTO](VC): When this unit attacks, if your opponent's vanguard is grade 3 or greater, this unit gets [Power]+5000 until end of that battle. If you have a vanguard with only one clan, it gets [Power]+5000 until end of that battle if your opponent's vanguard is grade 2 or greater instead of grade 3 or greater."
+      },
+      {
+        name: "Opener of Heart, Philya",
+        image: "assets/cards/opener-of-heart-philya.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[AUTO](RC): When this unit boosts, if your opponent has one or less rear-guards, or you played an order this turn, this unit gets [Power]+5000 until end of that battle, and at the end of that battle, [COST][put this unit into soul], and draw a card."
+      },
+      {
+        name: "Illusory Lantern Demonic Lady, Forcalor",
+        nameJp: "幻燈魔嬢 フォルカロル",
+        image: "assets/cards/illusory-lantern-demonic-lady-forcalor.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[AUTO]: When this unit is placed on (RC) from hand, [COST][Energy Charge 1].\n[AUTO][Energy Blast 3] 1/Turn: When this unit's boosted battle ends, if you paid the cost for your card's abilities totaling [Energy Blast]3 or more at the same time this turn, you may pay the cost. If you do, [COST][retire this unit], and draw a card."
+      },
+      {
+        name: "Cutie Paratrooper",
+        image: "assets/cards/cutie-paratrooper.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "Magia-[AUTO]: When this unit is placed on (RC) other than during the battle phase, if you have a grade 3 or greater vanguard with \"Harri\" in its card name, [COST][put a rear-guard with a different card name from this unit into soul], choose a card with a different card name from the card put for this cost from your soul, and you may call it to (RC). At the end of that turn, put that called unit into the soul."
+      },
+      {
+        name: "Masquerade Bunny",
+        image: "assets/cards/masquerade-bunny.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[CONT](Hand): While you are paying the cost for Stride, this card may be discarded as a grade 3.\n[ACT](Hand): If you have a \"Masked Magician, Harri\" crest, [COST][discard this card], search your deck or drop zone for up to one grade 3 card with \"Harri\" in its card name, reveal it and put it into hand, and if you searched the deck, shuffle the deck."
+      },
+      {
+        name: "Darkside Mirror Master",
+        nameJp: "ダークサイド・ミラーマスター",
+        image: "assets/cards/darkside-mirror-master.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "[CONT]: Sentinel (You may only have up to four cards with \"[CONT]: Sentinel\" in a deck.)\n[AUTO]: When this unit is put on (GC), choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from your hand, and discard it."
+      },
+      {
+        name: "Stem Deviate Dragon",
+        image: "assets/cards/stem-deviate-dragon.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "(This is a trigger unit. Front row: 10000, Back row: 5000.)\n[AUTO](RC): At the end of the battle this unit boosted, [COST][put this unit into soul], choose one of your units, and it gets [Power]+2000 until end of turn."
+      },
+      {
+        name: "Terrifying Wicked Dragon King, Vamfrieze",
+        image: "assets/cards/terrifying-wicked-dragon-king-vamfrieze.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "(This is an OVER trigger. Front row: +10000/Critical+1, Back row: +5000/Critical+1.)\nAdditional Effect - You get \"During your turn, all of your vanguards get [Power]+10000/[Critical]+1\" until end of this fight!"
+      },
+      {
+        name: "Swanky Enthraller",
+        image: "assets/cards/swanky-enthraller.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "(This is a trigger unit. Front row: 10000, Back row: 5000.)"
+      },
+      {
+        name: "Intrepid Spinner",
+        image: "assets/cards/intrepid-spinner.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "(This is a trigger unit. Front row: 10000, Back row: 5000.)"
+      },
+      {
+        name: "Gambling Juggler",
+        image: "assets/cards/gambling-juggler.webp",
+        grade: "G0",
+        section: "Main Deck",
+        effect: "(You may only have up to four [Heal] triggers in a deck.)"
+      }
+    ]
   }
 ];

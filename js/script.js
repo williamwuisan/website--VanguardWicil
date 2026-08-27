@@ -275,6 +275,7 @@ const DECK_ACCENTS = {
   'harri-premium-deck': '#ec4899',
   'thavas-deck': '#0ea5e9',
   'nightrose-premium-deck': '#2b3a8f',
+  'harri-standard-deck': '#ec4899',
 };
 
 /* ===== Themed FX: per-deck atmosphere on the detail page ===== */
@@ -288,6 +289,7 @@ const THEMED_DECKS = {
   'og-knight-deck': 'ogknight',
   'thavas-deck': 'armada',
   'nightrose-premium-deck': 'ghostship',
+  'harri-standard-deck': 'circus',
 };
 const THEME_TITLE_CLASS = {
   circus: 'is-festive',
