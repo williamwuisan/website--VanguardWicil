@@ -2074,5 +2074,117 @@ const DECKS = [
         effect: "(You may only have up to four [Heal] triggers in a deck.)"
       }
     ]
+  },
+  {
+    id: "altmile-deck",
+    name: "Altmile",
+    clan: "Keter Sanctuary",
+    image: "assets/cards/blue-sky-knight-altmile.webp",
+    cards: [
+      {
+        name: "Blue Sky Knight, Altmile",
+        nameJp: "青天の騎士 アルトマイル",
+        image: "assets/cards/blue-sky-knight-altmile.webp",
+        grade: "G3",
+        section: "Ride Line",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[CONT](VC)(GB2): During your turn, all of your front row units get [Power]+5000.\n[AUTO](VC): When your G unit Strides during your turn, [COST][Counter Blast 1], choose up to two cards from your hand, and call them to (RC). Choose up to two of your units, and they get [Power]+5000 until end of turn."
+      },
+      {
+        name: "Absolute Blade Knight, Livarot",
+        nameJp: "絶剣の騎士 リヴァーロ",
+        image: "assets/cards/absolute-blade-knight-livarot.webp",
+        grade: "G2",
+        section: "Ride Line",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing. The \"different card name\" wording follows the Japanese card and differs from the proxy image)\n[AUTO]: When this unit is rode upon by a grade 3 with \"Altmile\" in its card name, [COST][Soul Blast 1], search your deck for up to one grade 2 card with only Royal Paladin for its clan, reveal it and put it into hand, and shuffle your deck.\n[AUTO](RC): When this unit attacks, if you have a grade 3 or greater vanguard with \"Altmile\" in its card name, and you did not call a unit by the ability of your rear-guard this battle phase, and either you did not Stride this turn or there are two or more face up cards in your G zone, [COST][Counter Blast 1], search your deck for up to one grade 2 card with only Royal Paladin for its clan and a different card name from this unit, call it to (RC), and shuffle your deck.\n[AUTO](Soul/Drop): When your G unit Strides, [COST][put this card on the bottom of your deck], choose one of your hearts with \"Altmile\" in its card name, and until end of turn, reduce the next [Counter Blast] cost you pay for that card's abilities by 1.\n[CONT](RC): If there are two or more face up cards in your G zone, this unit gets [Power]+5000. (Active on your opponent's turn too)"
+      },
+      {
+        name: "Lunar Crescent Knight, Felax",
+        nameJp: "繊月の騎士 フェレックス",
+        image: "assets/cards/lunar-crescent-knight-felax.webp",
+        grade: "G1",
+        section: "Ride Line",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[AUTO]: When this unit is placed by riding from \"Shining Knight, Millius\", draw a card, and you get a \"Blue Sky Knight, Altmile\" crest."
+      },
+      {
+        name: "Shining Knight, Millius",
+        nameJp: "閃きの騎士 ミーリウス",
+        image: "assets/cards/shining-knight-millius.webp",
+        grade: "G0",
+        section: "Ride Line",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[AUTO]: When this unit is rode upon, if you went second, draw a card."
+      },
+      {
+        name: "Aerial Divine Knight, Altmile",
+        nameJp: "飛天の聖騎士 アルトマイル",
+        image: "assets/cards/aerial-divine-knight-altmile-ss20.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing. \"During your turn\" follows the Japanese card and is missing from the proxy image)\n(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Discard a grade 3 card with \"Altmile\" in its card name from your hand], [STRIDE] this card on your (VC) from face down. (When you Stride, your original vanguard becomes a heart card, and this unit gets that card's power and card name. At the end of the turn, return this unit face up.)\n[CONT](VC)(GB2): During your turn, if you have two or more grade 2 rear-guards, all of your front row units get [Power]+5000.\n[AUTO](VC)(GB2): When this unit attacks, [COST][Counter Blast 1], search your deck for up to two grade 2 cards with different names from each other, call them to (RC), and shuffle your deck."
+      },
+      {
+        name: "Shrouded Divine Knight, Gablade",
+        nameJp: "朧の聖騎士 ガブレード",
+        image: "assets/cards/shrouded-divine-knight-gablade-ss20.webp",
+        grade: "G (Stride/G unit)",
+        section: "Stride",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n(This card cannot be in your main deck)\n[STRIDE]-Stride Step-[COST][Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them], [STRIDE] this card on your (VC) from face down. (When you Stride, your original vanguard becomes a heart card, and this unit gets that card's power and card name. At the end of the turn, return this unit face up.)\n[AUTO](VC): When this unit attacks, [COST][Counter Blast 1 & turn a card from your G zone face up], search your deck for up to one grade 2 or greater card with only Royal Paladin for its clan, call it to (RC), it gets [Power]+5000 until end of turn, and shuffle your deck."
+      },
+      {
+        name: "Blue Sky Knight, Altmile",
+        nameJp: "青天の騎士 アルトマイル",
+        image: "assets/cards/blue-sky-knight-altmile-crest.webp",
+        grade: "Crest",
+        section: "Stride",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n(This is a Crest — a support card tied to the G zone, not part of the 50-card main deck.)\n[CONT]: You can perform Stride, and cannot ride grade 3 or greater cards without \"Altmile\" in their card names.\n[CONT]: The original [Power] of your grade 3 cards with \"Altmile\" in their card names become 13000. (Including heart cards)\n[CONT]: During your turn, if you have a grade 3 or greater vanguard with \"Altmile\" in its card name, all of your front row units get [Power]+5000 for each face up card in your G zone.\n[AUTO] 1/Turn: When you call a rear-guard to a circle with a unit on it by the ability of your card with \"Altmile\" in its card name, if the unit retired from that circle is grade 2, choose one of those retired cards, and put it into hand. (Add only one to your hand if two or more were put into drop at the same time by that call)"
+      },
+      {
+        name: "Knight of Greatspear",
+        nameJp: "ナイト・オブ・グレートスピア",
+        image: "assets/cards/knight-of-greatspear.webp",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[CONT](Deck/Drop): If you have a \"Blue Sky Knight, Altmile\" crest, this card is regarded as a grade 2.\n[AUTO]: When this unit is placed on (RC), [COST][Energy Blast 3], search your deck for up to one card with the same name as this unit, reveal it and put it into hand, and shuffle your deck.\n[AUTO](RC)(GB1): When this unit attacks, this unit gets [Power]+5000 until end of that battle.\n[AUTO]: When this card is discarded from hand for the cost of Stride, draw a card."
+      },
+      {
+        name: "Knight of Twin Swords",
+        nameJp: "ナイト・オブ・ツインソード",
+        image: "assets/cards/knight-of-twin-swords.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing. \"This battle phase\" and \"different card name\" follow the Japanese card and differ from the proxy image)\n[AUTO]: When this unit is placed on (RC), if you have a \"Blue Sky Knight, Altmile\" crest, [COST][Counter Blast 1 or Soul Blast 2], and draw a card.\n[AUTO](RC): When this unit attacks, if you have a grade 3 or greater vanguard with \"Altmile\" in its card name, and you did not call a unit by the ability of your rear-guard this battle phase, and either you did not Stride this turn or there are two or more face up cards in your G zone, [COST][Counter Blast 1], search your deck for up to one grade 2 card with only Royal Paladin for its clan and a different card name from this unit, call it to (RC), and shuffle your deck.\n[CONT](RC)(GC): If you have a \"Blue Sky Knight, Altmile\" crest, this unit gets [Shield]+5000. Then, if there are two or more face up cards in your G zone, it also gets [Power]+5000. (Active on your opponent's turn too)"
+      },
+      {
+        name: "Soaring Knight, Whitfred",
+        nameJp: "雄飛の騎士 ウィフトレッド",
+        image: "assets/cards/soaring-knight-whitfred.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[CONT]: If you have a vanguard with only Royal Paladin for its clan, this card is only Royal Paladin.\n[AUTO](RC): When this unit attacks, if you have a grade 3 or greater vanguard with \"Altmile\" in its card name, this unit gets [Power]+5000 until end of that battle. If this unit was placed by your card's ability this turn, [Power]+10000 instead of +5000.\n[AUTO](Drop): When your vanguard is attacked, if you have a \"Blue Sky Knight, Altmile\" crest, [COST][put this card on the bottom of your deck], and that vanguard gets [Power]+10000 until end of that battle. You cannot put cards with the same name as this card from drop on the bottom of your deck until end of turn."
+      },
+      {
+        name: "Laurel Knight, Sicilus",
+        nameJp: "月桂の騎士 シシルス",
+        image: "assets/cards/laurel-knight-sicilus.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[CONT](Hand): While you are paying the cost for Stride, this card may be discarded as a grade 3.\n[ACT](Hand): If you have a \"Blue Sky Knight, Altmile\" crest, [COST][discard this card], search your deck or drop zone for up to one grade 3 card with \"Altmile\" in its card name, reveal it and put it into hand, and if you searched your deck, shuffle your deck."
+      },
+      {
+        name: "Knight of Reform, Pir",
+        nameJp: "変革の騎士 ピール",
+        image: "assets/cards/knight-of-reform-pir.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[ACT](RC) 1/Turn: If you have a \"Blue Sky Knight, Altmile\" crest, [COST][reveal a grade 2 card from your hand and put it on the bottom of your deck, or put a grade 2 card from your drop zone on the bottom of your deck], and this unit gets [Power]+2000 until end of turn. If you put a card from your hand for this cost, draw a card."
+      },
+      {
+        name: "Laceration Dragon",
+        nameJp: "ラストレイション・ドラゴン",
+        image: "assets/cards/laceration-dragon.webp",
+        grade: "G1",
+        section: "Main Deck",
+        effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[CONT]: If you have a \"Blue Sky Knight, Altmile\" crest, this card gets all of the following.\n・[AUTO](RC): When this unit boosts, [COST][put a grade 2 card from your drop zone on the bottom of your deck], and this unit gets [Power]+5000 until end of that battle.\n・[AUTO]: When this unit is put on (GC), [COST][put up to two grade 2 cards with different names from your drop zone on the bottom of your deck in any order], and this unit gets [Shield]+5000 until end of that battle for each card put on the bottom of the deck for this cost."
+      }
+    ]
   }
 ];

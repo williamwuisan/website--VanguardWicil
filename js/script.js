@@ -276,6 +276,7 @@ const DECK_ACCENTS = {
   'thavas-deck': '#0ea5e9',
   'nightrose-premium-deck': '#2b3a8f',
   'harri-standard-deck': '#ec4899',
+  'altmile-deck': '#06b6d4',
 };
 
 /* ===== Themed FX: per-deck atmosphere on the detail page ===== */
