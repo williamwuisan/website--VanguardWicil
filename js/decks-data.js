@@ -2146,6 +2146,13 @@ const DECKS = [
         effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[CONT](Deck/Drop): If you have a \"Blue Sky Knight, Altmile\" crest, this card is regarded as a grade 2.\n[AUTO]: When this unit is placed on (RC), [COST][Energy Blast 3], search your deck for up to one card with the same name as this unit, reveal it and put it into hand, and shuffle your deck.\n[AUTO](RC)(GB1): When this unit attacks, this unit gets [Power]+5000 until end of that battle.\n[AUTO]: When this card is discarded from hand for the cost of Stride, draw a card."
       },
       {
+        name: "The Nebula Knight's Path to Reach for the Stars",
+        image: "assets/cards/nebula-knights-path-to-reach-for-the-stars.jpg",
+        grade: "G3",
+        section: "Main Deck",
+        effect: "(This is a Normal Order card — play it from hand instead of calling it as a unit.)\nThis card can be played from drop!\nBind this card, and perform one of the following.\n・Look at the top seven cards of your deck, choose up to one unit card with grade less than or equal to your vanguard from among them, call it to (RC), and shuffle the deck.\n・If you have a vanguard with \"Nebula Knight\" in its card name, [COST][Counter Blast 1], look at the top three cards of your deck, choose a card from among them, put it into hand, choose a card from among them, put it on top of the deck, and discard the remaining. If your opponent's vanguard is grade 3 or greater, choose two of your rear-guards, and they get [Power]+5000 until end of turn."
+      },
+      {
         name: "Knight of Twin Swords",
         nameJp: "ナイト・オブ・ツインソード",
         image: "assets/cards/knight-of-twin-swords.webp",
@@ -2160,6 +2167,13 @@ const DECKS = [
         grade: "G2",
         section: "Main Deck",
         effect: "(Not yet officially released in English at time of writing - unofficial translation of the Japanese DZ-SS20 printing)\n[CONT]: If you have a vanguard with only Royal Paladin for its clan, this card is only Royal Paladin.\n[AUTO](RC): When this unit attacks, if you have a grade 3 or greater vanguard with \"Altmile\" in its card name, this unit gets [Power]+5000 until end of that battle. If this unit was placed by your card's ability this turn, [Power]+10000 instead of +5000.\n[AUTO](Drop): When your vanguard is attacked, if you have a \"Blue Sky Knight, Altmile\" crest, [COST][put this card on the bottom of your deck], and that vanguard gets [Power]+10000 until end of that battle. You cannot put cards with the same name as this card from drop on the bottom of your deck until end of turn."
+      },
+      {
+        name: "Knight of Starry Skies, Zero",
+        image: "assets/cards/knight-of-starry-skies-zero.webp",
+        grade: "G2",
+        section: "Main Deck",
+        effect: "[CONT]: This card is regarded as \"Knight of Silence, Gallatin\".\n[AUTO]: If you have a vanguard with only Royal Paladin for its clan, this cost can be paid with \"[Energy Blast 3]\". When this unit is placed on (RC), if you do not have another rear-guard with the same card name as this unit, [COST][Counter Blast 1], and draw a card.\n[AUTO](RC): When this unit attacks a grade 3 or greater unit, this unit gets [Power]+5000 until end of that battle. If you have four or more units, it gets [Power]+10000 instead of +5000.\n[AUTO](RC) 1/Turn: When this unit attacks, if you have a vanguard with only Royal Paladin for its clan, you persona rode this turn, and this unit [Stand] by your vanguard's ability this turn, [COST][Counter Blast 1], and your opponent cannot activate their card's [AUTO] abilities until end of that battle."
       },
       {
         name: "Laurel Knight, Sicilus",
